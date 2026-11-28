@@ -12,7 +12,7 @@ public class OperacoesBasicas {
 
         System.out.println("Desempilhando 1 elemento:");
         int removido = pilha.pop();
-        if(removido != 0){
+        if(removido != -1){
             System.out.println("Elemento removido: "+removido);
         } else System.out.println("Pilha vazia");
 
